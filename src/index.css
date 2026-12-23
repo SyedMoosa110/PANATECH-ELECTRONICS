@@ -1,0 +1,5 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-paper text-ink font-sans antialiased;overflow-x:clip}
+h1,h2,h3{@apply font-display;letter-spacing:-.02em}
+section[id]{scroll-margin-top:5rem}
+:focus-visible{outline:3px solid #E5D94A;outline-offset:3px}
